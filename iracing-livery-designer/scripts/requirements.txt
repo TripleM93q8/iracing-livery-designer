@@ -1,0 +1,6 @@
+pillow
+numpy
+opencv-python
+psd-tools
+arabic-reshaper
+python-bidi

@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+# client work and iRacing files never belong in this repository
+work/
+final/
+upload/
+car_packs/
+*.psd
+*.tga
+*.mip
+*.npz
