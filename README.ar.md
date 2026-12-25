@@ -14,7 +14,7 @@
 
 | الملف | وش فايدته |
 |---|---|
-| <span dir="ltr">`1_livery_….tga`</span> | الليفري بصيغة 24-bit، ترفعه على Trading Paints مباشرة |
+| <span dir="ltr">`1_livery_….tga`</span> | الليفري بصيغة <span dir="ltr">24-bit</span>، ترفعه على Trading Paints مباشرة |
 | <span dir="ltr">`2_for_iracing/car_spec_….tga`</span> | ملف اللمعة (معدني، لامع، مطفي). iRacing يحوله إلى MIP اللي يطلبه الموقع |
 | <span dir="ltr">`steps.txt`</span> | خطوات الرفع بلغتك وبأسماء ملفاتك |
 | <span dir="ltr">`…_template.psd`</span> | ملف PSD بالطبقات للتعديل لاحقاً |
