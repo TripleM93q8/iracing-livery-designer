@@ -6,6 +6,17 @@
 - Keep elements separate: base, shapes, stripes, ornament, team logo, sponsors.
 - Save `art.png` at the template's size.
 
+## Working from reference pictures
+- Look at every picture, zoomed in, before drawing. Check they show the same livery: teams change details between races and seasons. If they differ, ask which one the client means.
+- Write a table by area: front bumper, bonnet, roof, left side, right side, rear, wing. For each, note the colours, where shapes start and end, and which picture shows it. Areas no picture shows are **unknown**.
+- Place lines by the car's landmarks (door edge, wheel arch, window corner), not by eye. Two pictures of the same line from different angles fix its real position and slope; one picture can mislead because of perspective.
+- Take a colour from evenly lit areas in more than one picture. Sun, shade and filters shift it, so confirm the hex values with the client.
+- Compare the left and right sides if both are visible. Many liveries are not symmetrical.
+- If the reference is a different car, match the idea to the new body's lines instead of stretching the shapes.
+- Fill unknown areas by continuing the visible lines and colours, and list them with the approval image so the client can correct them, or send a picture of that area.
+- Compare the preview with the reference from the closest matching angle before sending it.
+- If the design is somebody else's, make it inspired by it rather than identical, and don't carry over their logos or names without permission. If it is the client's own livery, match it as closely as the pictures allow.
+
 ## Laying out panels
 - Panels may be rotated or flipped in the template. Rely on the numbered panel map (`parts_test.png`) shown on the car itself, not on guesses from the template's shapes.
 - **Filling a whole panel:** each pixel value in `parts.png` is its panel number, so fill by number instead of rectangles that spill onto neighbours. Extend the edge a few pixels without entering another panel.

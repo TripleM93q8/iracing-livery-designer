@@ -43,14 +43,24 @@ A few cars have locked paint and no template (such as the Mercedes W12 and Willi
 
 Ask these in one message, and skip whatever the client already told you:
 
-- **Idea:** what mood do they want? Is there a livery that inspires them? Ask for its picture.
+- **Idea:** what mood do they want? Is there a livery that inspires them? Ask for pictures of it from several angles (see below).
 - **Colours:** specific ones, or should you suggest?
 - **Team:** the name exactly as written, and the logo (transparent PNG or SVG is best).
 - **Sponsors:** names, which is the main one, and logo files. No sponsors is fine.
 - **Number:** placed by iRacing (default) or painted into the design? A painted number needs Trading Paints Pro.
 - **Use:** personal, team, or shared with everyone?
 
-Then summarise the brief in 4 to 6 lines and ask for agreement. If they were inspired by another livery, borrow its language (layout, movement, colour balance) without copying it.
+**Reference livery:** one picture hides more than half the car, and whatever it hides you would have to guess. If the client sends a single picture, thank them and ask once for more, if they can get them. The most useful are:
+
+1. front three-quarter
+2. rear three-quarter, from the other side
+3. straight side view
+4. top view, or anything showing the bonnet and roof
+5. a close-up of any detail they love
+
+Sharp pictures of the same livery version, without filters, are best. The original livery file is better still, if it is theirs. If they have only the one picture, carry on with it: start on the brief, and say which parts you will design yourself because they can't be seen. Never hold up the work for more pictures. How to read them is in [references/design.md](references/design.md).
+
+Then summarise the brief in 4 to 6 lines and ask for agreement. With a reference, include what you are taking from it and what you had to fill in. Borrow its language (layout, movement, colour balance) without copying another person's work.
 
 **Sponsors:** iRacing's policy requires written permission from the owner of any logo or trademark, and bans tobacco, alcohol, drugs and political content. Tell the client once and ask whether they have permission. If they ask for something banned, decline that part and suggest an alternative. Never draw a logo from memory: ask for the file, because a near-miss logo looks wrong and embarrasses the client with their sponsor.
 

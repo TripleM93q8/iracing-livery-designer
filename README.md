@@ -20,7 +20,7 @@ Describe the livery you want, send your car's template, approve a preview, and g
 ## How it works
 
 1. **Car:** you name the exact model and year.
-2. **Idea:** mood, colours, team name, logos, sponsors, and any livery you like.
+2. **Idea:** mood, colours, team name, logos, sponsors, and pictures of any livery you like, from several angles if possible.
 3. **Template:** you send the car's PSD. It is free from [Trading Paints](https://www.tradingpaints.com/cartemplates) or iRacing's Paint page.
 4. **Preview:** you get an image with colour options and suggestions, and ask for changes until you approve it.
 5. **Files:** made only after you approve, then checked for size, format, damage and unpainted panels.
@@ -64,6 +64,7 @@ Have these ready:
 
 - the template PSD for your car
 - your team logo and sponsor logos (transparent PNG or SVG)
+- if another livery inspires you: pictures of it from several angles, if you can (front and rear three-quarter, side, top). One picture works, but more angles mean less guessing and a closer result
 - for the preview: iRacing open on the same Windows computer, or a screenshot of the car in plain white from its Paint page
 
 ## Tested with
